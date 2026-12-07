@@ -8,7 +8,7 @@
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=samet168&label=PROFILE%20VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=moeun-samet&label=PROFILE%20VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
 <img src="https://img.shields.io/badge/LOCATION-CAMBODIA-0d1117?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1f6feb" alt="Location" />
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-238636?style=for-the-badge&logo=github&logoColor=white" alt="Open to Collaborate" />
 
@@ -66,13 +66,13 @@ focus:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/samet168/E-commerce-App">E-commerce Platform</a></h3>
+      <h3><a href="https://github.com/moeun-samet/E-commerce-App">E-commerce Platform</a></h3>
       <img src="https://img.shields.io/badge/Mobile_%26_Web-1f6feb?style=flat-square" alt="Mobile and Web" />
       <p>Cross-platform mobile shopping app paired with a Python backend and JavaScript web frontend.</p>
       <code>Dart</code> <code>Flutter</code> <code>Python</code> <code>JavaScript</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/samet168/Pharmacy-POS-Backend">Pharmacy POS System</a></h3>
+      <h3><a href="https://github.com/moeun-samet/Pharmacy-POS-Backend">Pharmacy POS System</a></h3>
       <img src="https://img.shields.io/badge/Enterprise_POS-238636?style=flat-square" alt="Enterprise POS" />
       <p>Full-featured Pharmacy Point-of-Sale suite covering Backend, Frontend, and Front-Office.</p>
       <code>Java</code> <code>Spring Boot</code> <code>TypeScript</code>
@@ -80,13 +80,13 @@ focus:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/samet168/mini-menu-api-gateway">Mini-Menu Microservices</a></h3>
+      <h3><a href="https://github.com/moeun-samet/mini-menu-api-gateway">Mini-Menu Microservices</a></h3>
       <img src="https://img.shields.io/badge/Architecture-8957e5?style=flat-square" alt="Architecture" />
       <p>Distributed ordering architecture with API Gateway, Auth, Catalog, and Order services.</p>
       <code>Python</code> <code>FastAPI</code> <code>TypeScript</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/samet168/pos_system_managermat_back_-saas-">SaaS POS Management</a></h3>
+      <h3><a href="https://github.com/moeun-samet/pos_system_managermat_back_-saas-">SaaS POS Management</a></h3>
       <img src="https://img.shields.io/badge/Multi--Tenant_SaaS-1f6feb?style=flat-square" alt="SaaS" />
       <p>Multi-tenant SaaS Point-of-Sale backend and merchant management dashboard.</p>
       <code>Python</code> <code>TypeScript</code> <code>SaaS</code>
@@ -94,13 +94,13 @@ focus:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/samet168/clone-Voice">AI Voice & Animation</a></h3>
+      <h3><a href="https://github.com/moeun-samet/clone-Voice">AI Voice & Animation</a></h3>
       <img src="https://img.shields.io/badge/AI_%26_Media-da3633?style=flat-square" alt="AI and Media" />
-      <p>AI-powered voice cloning (<a href="https://github.com/samet168/clone-Voice">clone-Voice</a>) and animation/video tools (<a href="https://github.com/samet168/ai-animation">ai-animation</a>).</p>
+      <p>AI-powered voice cloning (<a href="https://github.com/moeun-samet/clone-Voice">clone-Voice</a>) and animation/video tools (<a href="https://github.com/moeun-samet/ai-animation">ai-animation</a>).</p>
       <code>Python</code> <code>AI</code> <code>Automation</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/samet168/student_Attendance-with-googleSheet">Student Attendance + Sheets</a></h3>
+      <h3><a href="https://github.com/moeun-samet/student_Attendance-with-googleSheet">Student Attendance + Sheets</a></h3>
       <img src="https://img.shields.io/badge/Automation-d29922?style=flat-square" alt="Automation" />
       <p>Real-time student attendance tracking integrated directly with Google Sheets.</p>
       <code>TypeScript</code> <code>Google Sheets API</code>
@@ -115,12 +115,12 @@ focus:
 <div align="center">
 
 <a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=samet168&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=moeun-samet&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
 </a>
 
 <br /><br />
 
-<img width="100%" src="https://ghchart.rshah.org/58a6ff/samet168" alt="GitHub Contribution Chart" />
+<img width="100%" src="https://ghchart.rshah.org/58a6ff/moeun-samet" alt="GitHub Contribution Chart" />
 
 </div>
 
