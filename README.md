@@ -1,77 +1,108 @@
 <div align="center">
 
-# Hi there, I'm Moeun Samet 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Moeun%20Samet&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Microservices%20%E2%80%A2%20AI%20Builder&descAlignY=62&descSize=16&animation=fadeIn" alt="Header Banner" />
 
-### Full-Stack Developer • Microservices • POS & AI Builder
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+POS+%26+SaaS+Systems;Designing+Microservices+%26+REST+APIs;Crafting+AI+Voice%2C+Video+%26+Automation+Tools" alt="Typing SVG" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+%26+Mobile+Developer;Building+POS+Systems+%26+Microservices;Exploring+AI+Voice%2C+Video+%26+Automation)](https://git.io/typing-svg)
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=samet168&label=PROFILE%20VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/LOCATION-CAMBODIA%20%F0%9F%87%B0%F0%9F%87%AD-0d1117?style=for-the-badge&labelColor=1f6feb" alt="Location" />
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-238636?style=for-the-badge" alt="Open to Collaborate" />
 
 </div>
 
----
+<br />
 
-### 👨‍💻 About Me
+## ⚡ About Me
 
-- 🔭 Currently building **SaaS POS Systems**, **Microservices Architectures**, and **AI Automation Tools**
-- 🛠️ Experienced across **Python**, **TypeScript/JavaScript**, **Java (Spring Boot)**, **PHP (Laravel)**, and **Flutter (Dart)**
-- 🚀 Passionate about turning real-world business workflows (POS, Inventory, Attendance, E-Commerce) into clean software
-- 🌍 Based in **Cambodia** 🇰🇭
+```yaml
+name: Moeun Samet
+role: Full-Stack Developer & AI Builder
+location: Cambodia 🇰🇭
+focus:
+  - SaaS POS & Inventory Systems
+  - Distributed Microservices & API Gateways
+  - Cross-Platform Mobile & Web Apps
+  - AI Voice Cloning, Video & Automation
+```
 
----
+<br />
 
-### 🚀 Tech Stack & Skills
-
-#### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-#### Frameworks, Libraries & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📌 Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| [**E-commerce-App**](https://github.com/samet168/E-commerce-App) | Cross-platform E-commerce mobile app with full backend & web frontend | `Dart` `Python` `JS` |
-| [**Pharmacy-POS**](https://github.com/samet168/Pharmacy-POS-Backend) | Complete Pharmacy Point-of-Sale system (Backend, Frontend & Front-Office) | `Java` `TypeScript` |
-| [**Mini-Menu Microservices**](https://github.com/samet168/mini-menu-api-gateway) | Distributed ordering platform with API Gateway, Auth, Catalog & Order services | `Python` `TypeScript` |
-| [**SaaS POS Management**](https://github.com/samet168/pos_system_managermat_back_-saas-) | Multi-tenant SaaS POS backend and management dashboard | `Python` `TypeScript` |
-| [**clone-Voice**](https://github.com/samet168/clone-Voice) & [**ai-animation**](https://github.com/samet168/ai-animation) | AI-powered voice cloning and video/animation tools | `Python` `AI` |
-| [**Student Attendance**](https://github.com/samet168/student_Attendance-with-googleSheet) | Attendance management system synced with Google Sheets | `TypeScript` |
-
----
-
-### 📊 GitHub Stats
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![Samet's GitHub Stats](https://github-readme-stats.vercel.app/api?username=samet168&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-languages/?username=samet168&layout=compact&theme=tokyonight&hide_border=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=samet168&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,php,dart,cs,cpp,fastapi,spring,laravel,react,vue,flutter,html,css,git,vscode&theme=dark&perline=9" alt="Tech Stack Icons" />
+</a>
 
 </div>
 
----
+<br />
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/samet168/E-commerce-App">E-commerce Platform</a></h3>
+      <p>Cross-platform mobile shopping app paired with a Python backend and JavaScript web frontend.</p>
+      <code>Dart</code> <code>Flutter</code> <code>Python</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💊 <a href="https://github.com/samet168/Pharmacy-POS-Backend">Pharmacy POS System</a></h3>
+      <p>Full-featured Pharmacy Point-of-Sale suite covering Backend, Frontend, and Front-Office.</p>
+      <code>Java</code> <code>Spring Boot</code> <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/samet168/mini-menu-api-gateway">Mini-Menu Microservices</a></h3>
+      <p>Distributed ordering architecture with API Gateway, Auth, Catalog, and Order services.</p>
+      <code>Python</code> <code>FastAPI</code> <code>TypeScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 <a href="https://github.com/samet168/pos_system_managermat_back_-saas-">SaaS POS Management</a></h3>
+      <p>Multi-tenant SaaS Point-of-Sale backend and merchant management dashboard.</p>
+      <code>Python</code> <code>TypeScript</code> <code>SaaS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ <a href="https://github.com/samet168/clone-Voice">AI Voice & Animation</a></h3>
+      <p>AI-powered voice cloning (<a href="https://github.com/samet168/clone-Voice">clone-Voice</a>) and animation/video tools (<a href="https://github.com/samet168/ai-animation">ai-animation</a>).</p>
+      <code>Python</code> <code>AI</code> <code>Automation</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/samet168/student_Attendance-with-googleSheet">Student Attendance + Sheets</a></h3>
+      <p>Real-time student attendance tracking integrated directly with Google Sheets.</p>
+      <code>TypeScript</code> <code>Google Sheets API</code>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-⭐️ *Thanks for visiting my profile! Feel free to explore my repositories and connect.*
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samet168&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-languages/?username=samet168&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+
+<br />
+
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=samet168&theme=tokyo-night&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</a>
+
+<br />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samet168&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution Graph" />
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=110&section=footer" alt="Footer Banner" />
