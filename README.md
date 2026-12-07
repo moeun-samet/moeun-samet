@@ -35,8 +35,26 @@ focus:
 
 <div align="center">
 
+**Languages**
+<br />
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,php,dart,cs,cpp,fastapi,spring,laravel,react,vue,flutter,html,css,git,vscode&theme=dark&perline=9" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,php,dart,cs,cpp,html,css&theme=dark&perline=10" alt="Languages" />
+</a>
+
+<br /><br />
+
+**Frameworks & Libraries**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=fastapi,spring,laravel,react,nextjs,vue,flutter,nodejs,express,tailwind,bootstrap&theme=dark&perline=11" alt="Frameworks and Libraries" />
+</a>
+
+<br /><br />
+
+**Databases & Tools**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,firebase,docker,git,github,postman,figma,vscode&theme=dark&perline=12" alt="Databases and Tools" />
 </a>
 
 </div>
